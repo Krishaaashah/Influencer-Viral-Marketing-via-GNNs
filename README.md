@@ -47,16 +47,6 @@ What the numbers say, including the unflattering parts:
 - **The top-k trap.** Choosing the 20 highest-scored users reaches only 547 users, worse than 20 random users (781), because they all sit in one dense community. The diversity discount lifts this to 930 users (93% of the greedy reference).
 - PageRank and the greedy reference are still stronger seed selectors than GNN-GDS on this network. The ranking-loss gain over plain GraphSAGE is small and mostly within one standard deviation.
 
-## Mapping to the CA3 rubric
-
-| Rubric criterion | CO | Marks | Report section | Code |
-|---|---|---|---|---|
-| Problem understanding and graph formulation | CO1 | 2 | Section 1 | `src/common.py` (snapshot-based diffusion model) |
-| Selection of graph representation | CO2 | 1 | Section 2 | `src/models.py` (sparse message passing), `src/graph_stats.py` |
-| Data preparation and implementation | CO3 | 2 | Section 3 | `src/setup_exp.py` (features, labels, folds, metrics) |
-| Application of GNN architecture | CO4 | 2 | Section 4 | `src/models.py` (GCN, GraphSAGE, GAT, ranking loss), `src/run_main.py`, `src/run_gat.py` |
-| Innovation and creativity | CO5 | 3 | Section 5 | RA-SAGE in `src/models.py`, GNN-GDS in `src/run_seeds.py` |
-| Results interpretation and real-world impact | CO5 | 3 | Sections 6 and 7 | `src/figs_results.py`, `results/`, `figures/` |
 
 ## Repository layout
 
