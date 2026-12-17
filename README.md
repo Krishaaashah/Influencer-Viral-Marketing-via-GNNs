@@ -2,15 +2,6 @@
 
 **Problem statement.** To use Graph Neural Networks to predict user influence in a social network and select a small, diverse set of seed users that maximizes the reach of a viral marketing campaign under a fixed budget.
 
-CA3 Graph-Based Case Study, Symbiosis Institute of Technology, Pune (Constituent of Symbiosis International (Deemed University)).
-
-| Team member | PRN |
-|---|---|
-| Krisha Shah | 24070126512 |
-| Janhavi Doijad | 23070126153 |
-| Sahil Awatrami | 23070126112 |
-
-The full write-up (18 pages, figures and tables) is in [`report/`](report/GNN_Influencer_Marketing_Case_Study.pdf).
 
 ## What we did
 
